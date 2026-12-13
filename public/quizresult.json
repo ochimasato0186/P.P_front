@@ -1,0 +1,37 @@
+{
+  "uid": "FirebaseのユーザーID",
+  "language": "日本語",
+  "totalQuestions": 10,
+  "correctCount": 6,
+  "accuracy": 60,
+  "answeredAt": "2026-12-13T04:00:00.000Z",
+  "results": [
+    {
+      "questionNo": 1,
+      "type": "trueFalse",
+      "question": "問題文",
+      "userAnswer": "〇",
+      "correctAnswer": "〇",
+      "isCorrect": true,
+      "options": [],
+      "explanation": "問題の解説文",
+      "reference": "参考資料"
+    },
+    {
+      "questionNo": 2,
+      "type": "multipleChoice",
+      "question": "問題文",
+      "userAnswer": 2,
+      "correctAnswer": 3,
+      "isCorrect": false,
+      "options": [
+        "選択肢1",
+        "選択肢2",
+        "選択肢3",
+        "選択肢4"
+      ],
+      "explanation": "問題の解説文",
+      "reference": "参考資料"
+    }
+  ]
+}
